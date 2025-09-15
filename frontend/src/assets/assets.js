@@ -45,6 +45,7 @@ export const products = [
     salePrice: 449.99,
     rating: 4.8,
     featured: false,
+    inStock: true,
   },
   {
     id: 2,
@@ -59,6 +60,7 @@ export const products = [
     salePrice: null,
     rating: 4.5,
     featured: true,
+    inStock: true,
   },
   {
     id: 3,
@@ -73,6 +75,7 @@ export const products = [
     salePrice: 179.99,
     rating: 4.7,
     featured: false,
+    inStock: false,
   },
   {
     id: 4,
@@ -87,6 +90,7 @@ export const products = [
     salePrice: null,
     rating: 4.6,
     featured: true,
+    inStock: true,
   },
   {
     id: 5,
@@ -101,6 +105,7 @@ export const products = [
     salePrice: 79.99,
     rating: 4.4,
     featured: true,
+    inStock: false,
   },
   {
     id: 6,
@@ -115,6 +120,7 @@ export const products = [
     salePrice: 449.99,
     rating: 4.8,
     featured: false,
+    inStock: true,
   },
   {
     id: 7,
@@ -129,5 +135,6 @@ export const products = [
     salePrice: 449.99,
     rating: 4.8,
     featured: true,
+    inStock: true,
   },
 ];

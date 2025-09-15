@@ -56,6 +56,7 @@ const Navbar = () => {
         <div className="cursor-pointer">
           <div
             onMouseEnter={() => setDropdownOpen(true)}
+            onClick={() => setDropdownOpen(false)}
             className="flex items-center mx-2 text-gray-700 hover:text-[#381460] gap-2"
           >
             <NavLink to="/shop" className="">
